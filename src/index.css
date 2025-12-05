@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Base colors - eco-focused palette */
+    --background: 0 0% 100%;
+    --foreground: 160 15% 15%;
+
+    /* Card surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 160 15% 15%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 15% 15%;
+
+    /* Primary - Emerald green for eco theme */
+    --primary: 160 84% 39%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 160 70% 55%;
+
+    /* Secondary - Sky blue for trust/municipal */
+    --secondary: 200 80% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted surfaces */
+    --muted: 160 10% 96%;
+    --muted-foreground: 160 8% 45%;
+
+    /* Accent - Amber for alerts */
+    --accent: 38 92% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Alert levels */
+    --alert-warning: 45 93% 58%;
+    --alert-high: 25 95% 53%;
+    --alert-urgent: 0 84% 60%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 160 15% 88%;
+    --input: 160 15% 88%;
+    --ring: 160 84% 39%;
+
+    /* Success color */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(160 84% 39%), hsl(160 70% 55%));
+    --gradient-secondary: linear-gradient(135deg, hsl(200 80% 50%), hsl(210 85% 60%));
+    --gradient-alert: linear-gradient(135deg, hsl(45 93% 58%), hsl(25 95% 53%));
+    --gradient-hero: linear-gradient(135deg, hsl(160 84% 39%) 0%, hsl(160 70% 55%) 50%, hsl(200 80% 50%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px hsl(160 15% 15% / 0.05);
+    --shadow-md: 0 4px 6px hsl(160 15% 15% / 0.1);
+    --shadow-lg: 0 10px 25px hsl(160 15% 15% / 0.15);
+    --shadow-xl: 0 20px 40px hsl(160 15% 15% / 0.2);
+    --shadow-glow: 0 0 30px hsl(160 70% 55% / 0.4);
+
+    --radius: 0.75rem;
+
+    /* Sidebar */
+    --sidebar-background: 160 20% 98%;
+    --sidebar-foreground: 160 15% 20%;
+    --sidebar-primary: 160 84% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 160 15% 92%;
+    --sidebar-accent-foreground: 160 15% 20%;
+    --sidebar-border: 160 15% 88%;
+    --sidebar-ring: 160 84% 39%;
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  .dark {
+    --background: 160 20% 8%;
+    --foreground: 160 10% 95%;
+
+    --card: 160 15% 12%;
+    --card-foreground: 160 10% 95%;
+
+    --popover: 160 15% 12%;
+    --popover-foreground: 160 10% 95%;
+
+    --primary: 160 70% 55%;
+    --primary-foreground: 160 20% 8%;
+    --primary-glow: 160 60% 65%;
+
+    --secondary: 200 70% 55%;
+    --secondary-foreground: 160 20% 8%;
+
+    --muted: 160 15% 18%;
+    --muted-foreground: 160 10% 65%;
+
+    --accent: 38 85% 55%;
+    --accent-foreground: 160 20% 8%;
+
+    --alert-warning: 45 85% 60%;
+    --alert-high: 25 90% 58%;
+    --alert-urgent: 0 75% 65%;
+
+    --destructive: 0 75% 65%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 160 15% 20%;
+    --input: 160 15% 20%;
+    --ring: 160 70% 55%;
+
+    --success: 142 70% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --sidebar-background: 160 20% 10%;
+    --sidebar-foreground: 160 10% 90%;
+    --sidebar-primary: 160 70% 55%;
+    --sidebar-primary-foreground: 160 20% 8%;
+    --sidebar-accent: 160 15% 18%;
+    --sidebar-accent-foreground: 160 10% 90%;
+    --sidebar-border: 160 15% 20%;
+    --sidebar-ring: 160 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
